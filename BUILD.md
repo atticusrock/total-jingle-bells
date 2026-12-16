@@ -4,6 +4,13 @@
 
 ## Русский
 
+В ветке `main` хранится документация. Чтобы собрать версию 1.22, получите исходники из тега `v1.22` в отдельную папку.
+
+```sh
+git clone --branch v1.22 --depth 1 https://github.com/atticusrock/total-jingle-bells.git total-jingle-bells-1.22
+cd total-jingle-bells-1.22
+```
+
 Выполняйте команды в Терминале из корня проекта на Mac. Для сборки нужны инструменты командной строки Xcode, для проверки переводов — Python 3, для упаковки DMG — Python 3 и pip.
 
 ### Собрать приложение
@@ -38,6 +45,13 @@ python3 Tests/localization.py
 При первом запуске скрипт устанавливает `ds-store` и `mac-alias` в `.build/dmgtools`. Он создаёт и проверяет DMG в корне проекта. Номер версии в имени файла берётся из собранного приложения.
 
 ## English
+
+The `main` branch contains documentation. To build version 1.22, clone the `v1.22` tag into a separate directory.
+
+```sh
+git clone --branch v1.22 --depth 1 https://github.com/atticusrock/total-jingle-bells.git total-jingle-bells-1.22
+cd total-jingle-bells-1.22
+```
 
 Run the commands in Terminal from the project root on a Mac. Building requires the Xcode command line tools. Checking translations requires Python 3. Packaging the DMG requires Python 3 and pip.
 
