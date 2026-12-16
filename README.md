@@ -15,6 +15,8 @@
 
 Откройте DMG, перетащите приложение в «Программы» и запустите его. Нажмите снежинку в строке меню и выберите **«Вырастить всё за 15 секунд»**. Язык выбирается в настройках macOS.
 
+> **Если macOS не удаётся проверить разработчика при первом запуске**, закройте предупреждение. Если вы доверяете источнику загрузки, откройте **Системные настройки → Конфиденциальность и безопасность**. Прокрутите вниз, найдите **Total Jingle Bells**, нажмите **«Всё равно открыть»** и подтвердите кнопкой **«Открыть»**. [Инструкция Apple](https://support.apple.com/ru-ru/102445)
+
 Сборка подписана локально (ad hoc) и не прошла нотариальную проверку Apple. macOS может заблокировать запуск скачанной копии. [Как собрать из исходников](README.ru.md#сборка).
 
 ![Дворник на перерыве / Janitor on a break](Dances.gif)
@@ -29,6 +31,8 @@ A free macOS menu bar app that brings snowfall to your desktop. Snow and icicles
 - Choose Energy Saver or let the app automatically reduce activity on battery power.
 
 Open the DMG, drag the app to Applications and launch it. Click the snowflake in the menu bar and choose **Grow Everything in 15 Seconds**. The interface follows your macOS language preferences.
+
+> **If macOS can’t verify the developer on first launch**, dismiss the warning. If you trust the download source, go to **System Settings → Privacy & Security**. Scroll down to **Total Jingle Bells**, click **Open Anyway**, then click **Open** to confirm. [Apple’s instructions](https://support.apple.com/en-us/102445)
 
 This build is ad hoc signed and has not been notarized by Apple. macOS may block the downloaded copy. [Build from source](README.en.md#build-and-test).
 

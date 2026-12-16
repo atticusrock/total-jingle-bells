@@ -6,6 +6,8 @@
 
 On macOS 12 or later, open the DMG, drag **Total Jingle Bells** to **Applications**, eject the disk image and launch the app. Click the snowflake in the menu bar. There is no Dock icon. The interface follows your macOS language preferences. To override them, select English or Russian for the app in **Language & Region** and relaunch it.
 
+> **If macOS can’t verify the developer on first launch**, dismiss the warning. If you trust the download source, go to **System Settings → Privacy & Security**. Scroll down to **Total Jingle Bells**, click **Open Anyway**, then click **Open** to confirm. [Apple’s instructions](https://support.apple.com/en-us/102445)
+
 The app is ad hoc signed and has not been notarized by Apple. macOS may block a downloaded copy. You can build it locally using the instructions below.
 
 ## Try it in 15 seconds
