@@ -1,0 +1,7 @@
+.build/
+.DS_Store
+*.app/
+*.dmg
+/Hakken-reference.gif
+/Performance.csv
+/Performance.md
