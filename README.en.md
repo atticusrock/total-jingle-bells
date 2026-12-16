@@ -1,6 +1,6 @@
 # Total Jingle Bells 1.22
 
-[Русский](README.ru.md) · [Download DMG](https://github.com/atticusrock/total-jingle-bells/releases/latest) · [MIT](LICENSE)
+[Русский](README.ru.md) · [Download DMG](https://github.com/atticusrock/total-jingle-bells/releases/download/v1.22/Total-Jingle-Bells-1.22.dmg) · [MIT](LICENSE)
 
 ## Getting started
 
@@ -8,7 +8,7 @@ On macOS 12 or later, open the DMG, drag **Total Jingle Bells** to **Application
 
 > **If macOS can’t verify the developer on first launch**, dismiss the warning. If you trust the download source, go to **System Settings → Privacy & Security**. Scroll down to **Total Jingle Bells**, click **Open Anyway**, then click **Open** to confirm. [Apple’s instructions](https://support.apple.com/en-us/102445)
 
-The app is ad hoc signed and has not been notarized by Apple. macOS may block a downloaded copy. You can build it locally using the instructions below.
+The app is ad hoc signed and has not been notarized by Apple. macOS may block a downloaded copy.
 
 ## Try it in 15 seconds
 
@@ -46,16 +46,3 @@ Lights run around the desktop behind windows and the Dock. **Bright Lights** add
 ## Window tracking
 
 The app reads window geometry through Core Graphics without recording the screen. It approximates windows as rectangles and treats full-display floating panels as transparent overlays. Unusual shapes or opaque panels can cause visual mismatches. Automatic window tiling can trigger the shake gesture.
-
-## Build and test
-
-With Xcode command line tools installed, run `./build.sh` to create an ad hoc signed universal app for Intel and Apple Silicon. To build the DMG, run `./package.sh` with Python 3 and pip installed. It installs ds-store and mac-alias locally under `.build/dmgtools`. Eject any previous image first.
-
-Run these checks after building.
-
-```sh
-mkdir -p .build
-swiftc -module-cache-path "$PWD/.build/modules" Sources/Snow.swift Sources/Sweep.swift Sources/Ice.swift Sources/IceFall.swift Sources/Lights.swift Sources/Windows.swift Sources/Hakken.swift Sources/Janitor.swift Sources/Power.swift Tests/main.swift -o .build/tests
-.build/tests
-python3 Tests/localization.py
-```

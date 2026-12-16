@@ -17,7 +17,7 @@
 
 > **Если macOS не удаётся проверить разработчика при первом запуске**, закройте предупреждение. Если вы доверяете источнику загрузки, откройте **Системные настройки → Конфиденциальность и безопасность**. Прокрутите вниз, найдите **Total Jingle Bells**, нажмите **«Всё равно открыть»** и подтвердите кнопкой **«Открыть»**. [Инструкция Apple](https://support.apple.com/ru-ru/102445)
 
-Сборка подписана локально (ad hoc) и не прошла нотариальную проверку Apple. macOS может заблокировать запуск скачанной копии. [Как собрать из исходников](README.ru.md#сборка).
+Сборка подписана локально (ad hoc) и не прошла нотариальную проверку Apple. macOS может заблокировать запуск скачанной копии.
 
 ![Дворник на перерыве / Janitor on a break](Dances.gif)
 
@@ -34,6 +34,6 @@ Open the DMG, drag the app to Applications and launch it. Click the snowflake in
 
 > **If macOS can’t verify the developer on first launch**, dismiss the warning. If you trust the download source, go to **System Settings → Privacy & Security**. Scroll down to **Total Jingle Bells**, click **Open Anyway**, then click **Open** to confirm. [Apple’s instructions](https://support.apple.com/en-us/102445)
 
-This build is ad hoc signed and has not been notarized by Apple. macOS may block the downloaded copy. [Build from source](README.en.md#build-and-test).
+This build is ad hoc signed and has not been notarized by Apple. macOS may block the downloaded copy.
 
-[GitHub Releases](https://github.com/atticusrock/total-jingle-bells/releases) · [Поддержать автора / Support the author](https://www.donationalerts.com/r/atticusrock)
+[Для разработчиков / For developers](BUILD.md) · [Поддержать автора / Support the author](https://www.donationalerts.com/r/atticusrock)
