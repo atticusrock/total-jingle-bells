@@ -1,6 +1,6 @@
-# Total Jingle Bells 1.22
+# Total Jingle Bells 1.24
 
-[Русский](README.ru.md) · [Download DMG](https://github.com/atticusrock/total-jingle-bells/releases/download/v1.22/Total-Jingle-Bells-1.22.dmg) · [MIT](LICENSE)
+[Русский](README.ru.md) · [Download DMG 1.24](https://github.com/atticusrock/total-jingle-bells/releases/download/v1.24/Total-Jingle-Bells-1.24.dmg) · [MIT](LICENSE)
 
 ## Getting started
 
@@ -25,7 +25,7 @@ Shake the window by its title bar. Snow scatters across other windows, collects 
 
 ## Janitor
 
-Turn on **Janitor** and leave about 60 points of space above a wide window. The janitor waits for the preview to finish. Each display has its own janitor who visits exposed snowy edges in rotation. If another window interrupts a sweep, the janitor can return to the missed section later. Fresh snow starts collecting immediately.
+Choose **Janitor Settings → Janitor** and leave about 60 points of space above a wide window. The janitor waits for the preview to finish. Each display has its own janitor who visits exposed snowy edges in rotation. If another window interrupts a sweep, the janitor can return to the missed section later. Fresh snow starts collecting immediately.
 
 **Janitor Settings** lets you adjust sweeping speed (0.5× to 2×), breaks (every 5 to 60 seconds or never) and the minimum snow cover for a new job (10% to 100%). The defaults are 1×, 15 seconds and 50%. Icicles alone do not trigger sweeping.
 
@@ -35,13 +35,21 @@ For a quick look at the five different breaks, choose **Breaks → Every 5 secon
 
 ![Squat dance and arm wave](Dances.gif)
 
+## Snowflake menu
+
+Pause effects, switch snow or lights on and off, run the 15-second preview, select displays or choose a power mode from the main menu. **Snow and Drifts** groups snowfall intensity, wind and snow buildup. **Frost and Icicles** groups both switches, growth times and the reset command. **Light Settings** and **Janitor Settings** contain the remaining controls.
+
+## Lights only and display selection
+
+Turn on **Holiday Lights** and uncheck **Snow and Window Effects**. This hides snow, frost, ice and the janitor while keeping their preferences. Choose a snow density to turn them back on. **Displays** lets you select individual monitors. Changing the display selection restarts frost growth.
+
 ## Holiday lights
 
-Lights run around the desktop behind windows and the Dock. **Bright Lights** adds larger bulbs and a colored glow. **Light Patterns** offers alternating bulbs, a clockwise chase, independent twinkling or a steady glow. Choose one of four speeds and three contrast levels. Settings persist between launches.
+Lights run around the desktop behind windows and the Dock. **Bright Lights** adds larger bulbs and a colored glow. **Light Settings → Pattern** offers alternating bulbs, a clockwise chase, independent twinkling or a steady glow. Choose one of four speeds and three contrast levels. Settings persist between launches.
 
 ## Energy use
 
-**Automatic** checks stationary windows less often on battery power or in Low Power Mode. **Energy Saver** also does this on mains power. **Maximum Quality** checks more frequently and removes the 30 fps cap on falling snow. Dragged windows are tracked every frame. Animation pauses when the screen turns off or the session locks. A manual pause survives wake-up.
+**Automatic** checks stationary windows less often on battery power or in Low Power Mode. **Energy Saver** also does this on mains power and synchronizes the lights and snow at up to 30 fps. **Ultra Saver (20 fps)** can reduce smoothness. When macOS reports serious or critical thermal pressure, desktop animations temporarily switch to 20 fps until the Mac cools down. **Maximum Quality** checks more frequently and removes the 30 fps cap on falling snow. Dragged windows are tracked every frame. Animation pauses when the screen turns off or the session locks. A manual pause survives wake-up.
 
 ## Window tracking
 
