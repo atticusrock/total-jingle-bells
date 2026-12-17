@@ -5,13 +5,3 @@
 /Hakken-reference.gif
 /Performance.csv
 /Performance.md
-
-# Local development files kept outside the documentation branch
-/Assets/
-/Info.plist
-/Packaging/
-/Resources/
-/Sources/
-/Tests/
-/build.sh
-/package.sh
