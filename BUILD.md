@@ -4,14 +4,16 @@
 
 ## Русский
 
-В ветке `main` хранится документация. Чтобы собрать версию 1.24, получите исходники из тега `v1.24` в отдельную папку.
+В ветке `main` хранится документация. Чтобы собрать версию 1.25, получите исходники из тега `v1.25` в отдельную папку.
 
 ```sh
-git clone --branch v1.24 --depth 1 https://github.com/atticusrock/total-jingle-bells.git total-jingle-bells-1.24
-cd total-jingle-bells-1.24
+git clone --branch v1.25 --depth 1 https://github.com/atticusrock/total-jingle-bells.git total-jingle-bells-1.25
+cd total-jingle-bells-1.25
 ```
 
 Выполняйте команды в Терминале из корня проекта на Mac. Для сборки нужны инструменты командной строки Xcode, для проверки переводов — Python 3, для упаковки DMG — Python 3 и pip.
+
+Сборка 27 использует Core Animation. Оставьте флаг `METAL_SNOW` выключенным.
 
 ### Собрать приложение
 
@@ -34,6 +36,8 @@ swiftc -module-cache-path "$PWD/.build/modules" \
 python3 Tests/localization.py
 ```
 
+В графическом сеансе macOS запустите `./Tests/Overlay/run.sh` для сравнения полос снега с полноэкранным эталоном на подключённых дисплеях.
+
 ### Создать установочный образ
 
 Извлеките открытый образ Total Jingle Bells, затем выполните команду.
@@ -46,14 +50,16 @@ python3 Tests/localization.py
 
 ## English
 
-The `main` branch contains documentation. To build version 1.24, clone the `v1.24` tag into a separate directory.
+The `main` branch contains documentation. To build version 1.25, clone the `v1.25` tag into a separate directory.
 
 ```sh
-git clone --branch v1.24 --depth 1 https://github.com/atticusrock/total-jingle-bells.git total-jingle-bells-1.24
-cd total-jingle-bells-1.24
+git clone --branch v1.25 --depth 1 https://github.com/atticusrock/total-jingle-bells.git total-jingle-bells-1.25
+cd total-jingle-bells-1.25
 ```
 
 Run the commands in Terminal from the project root on a Mac. Building requires the Xcode command line tools. Checking translations requires Python 3. Packaging the DMG requires Python 3 and pip.
+
+Build 27 uses Core Animation. Leave `METAL_SNOW` undefined.
 
 ### Build the app
 
@@ -75,6 +81,8 @@ swiftc -module-cache-path "$PWD/.build/modules" \
 .build/tests
 python3 Tests/localization.py
 ```
+
+Run `./Tests/Overlay/run.sh` in a macOS desktop session to compare snow strips with a full-frame reference on connected displays.
 
 ### Create the disk image
 

@@ -1,6 +1,17 @@
-# Total Jingle Bells 1.24
+# Total Jingle Bells 1.25
 
-[Русский](README.ru.md) · [Download DMG 1.24](https://github.com/atticusrock/total-jingle-bells/releases/download/v1.24/Total-Jingle-Bells-1.24.dmg) · [MIT](LICENSE)
+[Русский](README.ru.md) · [Download DMG 1.25](https://github.com/atticusrock/total-jingle-bells/releases/download/v1.25/Total-Jingle-Bells-1.25.dmg) · [MIT](LICENSE)
+
+## Release notes
+
+Version 1.25, build 27 uses Core Animation. The experimental Metal renderer is disabled.
+
+- Snowdrifts and icicles now draw in narrow strips along window edges, reducing memory use while preserving snow density and speed.
+- The app checks stationary windows less often and still tracks dragged windows every frame.
+- With only the lights enabled, Energy Saver updates the slowest twinkle setting at 20 fps instead of 30. Brightness and timing stay the same.
+- Frost skips per-pixel calculations in fully frozen areas. The janitor reuses frames when leaning on the broom and dancing the wave.
+
+In a 15-minute test per version on an Intel MacBook Pro, average resident memory (RSS) fell from 43.07 MiB in 1.24 to 27.79 MiB in 1.25. Light snow and holiday lights ran on one display with frost, icicles and the janitor off. Results vary by setup.
 
 ## Getting started
 

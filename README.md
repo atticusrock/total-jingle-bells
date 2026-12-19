@@ -2,11 +2,11 @@
 
 **macOS 12+ · Intel & Apple Silicon · Русский / English · [MIT](LICENSE)**
 
-[Скачать / Download DMG 1.24](https://github.com/atticusrock/total-jingle-bells/releases/download/v1.24/Total-Jingle-Bells-1.24.dmg) · [Руководство](README.ru.md) · [English guide](README.en.md)
+[Скачать / Download DMG 1.25](https://github.com/atticusrock/total-jingle-bells/releases/download/v1.25/Total-Jingle-Bells-1.25.dmg) · [Руководство](README.ru.md) · [English guide](README.en.md)
 
 ## Русский
 
-В версии 1.24 настройки сгруппированы по эффектам, а дворник расходует меньше ресурсов при уборке. Можно выбрать мониторы и оставить только гирлянду без снега.
+**Версия 1.25, сборка 27.** Сугробы и сосульки занимают меньше памяти. Приложение реже проверяет неподвижные окна и экономнее обновляет гирлянду. [Что изменилось](README.ru.md#что-нового)
 
 Бесплатное приложение для строки меню macOS. За окнами идёт снег, на их верхних краях растут сугробы и сосульки. Встряхните окно за заголовок, чтобы стряхнуть снег, или поручите уборку дворнику.
 
@@ -25,7 +25,7 @@
 
 ## English
 
-Version 1.24 groups settings by effect and reduces CPU use while the janitor sweeps. Choose which displays to decorate or run the lights without snow.
+**Version 1.25, build 27.** Snowdrifts and icicles use less memory. The app checks stationary windows less often and reduces updates for slow holiday lights. [What changed](README.en.md#release-notes)
 
 A free macOS menu bar app that brings snowfall to your desktop. Snow and icicles collect along the tops of windows. Shake a window by its title bar to knock them loose, or let the janitor sweep the snow away.
 
